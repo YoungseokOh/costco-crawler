@@ -3,16 +3,17 @@
 ## `catalog_safety_blocked`
 증상:
 - workflow가 crawl/commit 전에 exit code 2로 실패
-- 로그에 `total_catalog_drop`, `category_catalog_drop`, 또는
-  `upstream_count_mismatch`가 표시됨
+- 로그에 `total_catalog_drop` 또는 `category_catalog_drop`이 표시됨
 
 조치:
 1. `python scripts/verify_source_parity.py` 실행
-2. 코코달인 `/saleSummary` 표시 수와 `/productList/{category_id}` 실제 수 확인
+2. 코코달인 `/productList/{category_id}`를 조회해 실제 상품 ID와 카테고리 확인
 3. 일시적인 원본 이상이면 승인하지 말고 다음 스케줄까지 기존 공개본 유지
 4. 실제 카탈로그 변경이면 수동 workflow의 `allow_unsafe_drop=true`로 명시적 승인
 
-`force=true`만으로는 안전장치가 해제되지 않습니다.
+`force=true` 실행에도 상품 감소 검사가 적용됩니다. `saleSummary`와 실제
+목록의 숫자 차이는 경고로 기록됩니다. 저장본은 실제 목록과 카테고리별
+상품 ID가 일치해야 검증을 통과합니다.
 
 ## 403 on dispatch
 증상:

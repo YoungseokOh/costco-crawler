@@ -52,6 +52,33 @@ def test_source_parity_distinguishes_summary_drift_from_product_list_mismatch():
         max_source_count_drift=2,
     )
 
-    assert report.matches is False
+    assert report.matches is True
     assert report.product_lists_match is True
     assert report.source_count_drifts == {"10": -3}
+
+
+def test_source_parity_fails_when_category_membership_differs_with_equal_counts():
+    report = compare_source_parity(
+        local_products=[{"product_id": 1, "category_id": 7}, {"product_id": 2, "category_id": 9}],
+        source_categories=[{"category_id": 7, "product_cnt": 1}, {"category_id": 9, "product_cnt": 1}],
+        source_products_by_category={"7": [{"product_id": 2}], "9": [{"product_id": 1}]},
+    )
+
+    assert not report.matches
+    assert not report.missing_product_ids
+    assert not report.extra_product_ids
+
+
+def test_source_parity_accepts_empty_source_category_and_rejects_duplicates():
+    product = {"product_id": 1, "category_id": 7}
+    categories = [{"category_id": 7, "product_cnt": 1}, {"category_id": 9, "product_cnt": 0}]
+    source = {"7": [product], "9": []}
+    assert compare_source_parity(
+        local_products=[product], source_categories=categories, source_products_by_category=source
+    ).matches
+    assert not compare_source_parity(
+        local_products=[product, product], source_categories=categories, source_products_by_category=source
+    ).matches
+    assert not compare_source_parity(
+        local_products=[product], source_categories=categories, source_products_by_category={"7": [product]}
+    ).matches

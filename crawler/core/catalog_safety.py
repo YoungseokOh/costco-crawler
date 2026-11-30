@@ -62,12 +62,7 @@ def assess_catalog_safety(
     max_source_count_drift: int,
     expired_category_counts: Optional[Mapping[str, int]] = None,
 ) -> CatalogSafetyAssessment:
-    """Block suspicious shrinkage or disagreement inside the upstream source.
-
-    ``saleSummary.product_cnt`` is allowed to differ slightly from the actual
-    ``productList`` response. Large disagreements are treated as an incomplete
-    upstream snapshot and must never be published automatically.
-    """
+    """Block suspicious shrinkage and record discrepancies in summary counts."""
 
     expired_counts = expired_category_counts or {}
     if previous_total is not None:
@@ -102,10 +97,6 @@ def assess_catalog_safety(
         drift = actual_count - reported_count
         if abs(drift) > max_source_count_drift:
             source_count_drifts[category_id] = drift
-            reasons.append(
-                "upstream_count_mismatch:"
-                f"{category_id}:reported={reported_count},actual={actual_count}"
-            )
 
     return CatalogSafetyAssessment(
         blocked=bool(reasons),

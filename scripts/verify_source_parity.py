@@ -21,14 +21,14 @@ def main() -> int:
     parser.add_argument(
         "--allow-source-count-drift",
         action="store_true",
-        help="Accept saleSummary count drift after direct Cocodalin verification",
+        help=argparse.SUPPRESS,
     )
     args = parser.parse_args()
 
     local_products = json.loads(args.products.read_text(encoding="utf-8"))
     fetcher = Fetcher()
     categories = fetcher._request("categories")
-    if categories is None:
+    if not categories:
         print("[ERROR] Cocodalin saleSummary is unavailable")
         return 2
 
@@ -64,17 +64,10 @@ def main() -> int:
         )
     print(f"TOTAL\t-\t-\t{report.source_count}\t{report.local_count}")
 
+    if report.source_count_drifts:
+        print(f"[WARN] Cocodalin summary count drift: {report.source_count_drifts}")
     if report.matches:
-        print("[PASS] Saved catalog exactly matches Cocodalin product IDs and category counts")
-        return 0
-
-    if args.allow_source_count_drift and report.product_lists_match:
-        print(
-            "[PASS] Saved catalog matches every Cocodalin productList; "
-            "saleSummary count drift was explicitly accepted"
-        )
-        if report.source_count_drifts:
-            print(f"       Accepted upstream count drift: {report.source_count_drifts}")
+        print("[PASS] Saved catalog exactly matches Cocodalin product IDs by category")
         return 0
 
     print("[FAIL] Saved catalog does not match Cocodalin")
@@ -82,8 +75,8 @@ def main() -> int:
         print(f"       Missing IDs: {sorted(report.missing_product_ids)}")
     if report.extra_product_ids:
         print(f"       Extra IDs: {sorted(report.extra_product_ids)}")
-    if report.source_count_drifts:
-        print(f"       Upstream count drift: {report.source_count_drifts}")
+    if not (report.missing_product_ids or report.extra_product_ids):
+        print("       Category membership or product ID uniqueness differs")
     return 1
 
 

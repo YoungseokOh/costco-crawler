@@ -41,6 +41,21 @@ data/versions             # versioned datasets
 - `crawl.yml`: scheduled crawl and dispatch to private deployment workflow
 - `image_transform_smoke.yml`: manual 3-image xAI transform smoke test that only uploads review artifacts
 
+### Monday catalog verification
+
+The scheduled crawler checks every hour from 12:00 to 22:00 KST on Mondays.
+A change in Cocodalin's product list can start a crawl while the notice is
+unchanged. The saved catalog must match a fresh read of every category's
+`productList` by product ID. A mismatch in `saleSummary` counts is logged as a
+warning. Detected catalog drops still use the existing thresholds.
+
+Review the next Monday run in the GitHub Actions history. For each scheduled
+run with a changed product list, check whether the parity step passed and a
+data commit was created. In the parity log, compare `TOTAL` for upstream and
+saved product IDs and inspect any `[WARN] Cocodalin summary count drift`
+entries. On November 30, the 16:00–18:00 KST runs were blocked by the processed
+food count difference of three.
+
 ### Manual Force Run
 
 If you run `crawl.yml` manually with `force=true`:

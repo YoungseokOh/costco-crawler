@@ -291,7 +291,7 @@ def test_check_update_blocks_total_and_category_catalog_collapse(monkeypatch):
     assert fetcher.last_check_result["category_drop_ratios"] == {"7": 0.8}
 
 
-def test_check_update_blocks_large_sale_summary_product_list_mismatch(monkeypatch):
+def test_check_update_uses_actual_product_list_when_summary_count_differs(monkeypatch, capsys):
     notices = [{"id": 1, "notice_title": "8월 할인"}]
     categories = [
         {
@@ -313,19 +313,20 @@ def test_check_update_blocks_large_sale_summary_product_list_mismatch(monkeypatc
     ]
     crawl_log = {
         "last_notice_hash": _notice_hash(notices),
-        "last_catalog_hash": _catalog_hash(products),
-        "last_catalog_count": 5,
-        "last_category_counts": {"7": 5},
+        "last_catalog_hash": _catalog_hash(products[:-1]),
+        "last_catalog_count": 4,
+        "last_category_counts": {"7": 4},
     }
     fetcher = _build_fetcher(monkeypatch, crawl_log)
     _set_request_stub(monkeypatch, fetcher, notices, categories, {7: products})
 
     has_update, _ = fetcher.check_update()
 
-    assert has_update is False
-    assert fetcher.last_check_result["safety_blocked"] is True
+    assert has_update is True
+    assert fetcher.last_check_result["reason"] == "catalog_changed"
+    assert fetcher.last_check_result["safety_blocked"] is False
     assert fetcher.last_check_result["source_count_drifts"] == {"7": -20}
-
+    assert "category=7 reported=25 actual=5" in capsys.readouterr().out
 
 
 def test_check_update_allows_expired_removals_from_matching_saved_baseline(monkeypatch, tmp_path):

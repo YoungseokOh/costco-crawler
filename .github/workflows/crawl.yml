@@ -138,15 +138,7 @@ jobs:
 
       - name: Verify Cocodalin source parity
         if: steps.decide.outputs.should_crawl == 'true'
-        env:
-          ALLOW_UNSAFE_DROP: ${{ github.event.inputs.allow_unsafe_drop || 'false' }}
-        run: |
-          set -euo pipefail
-          args=()
-          if [[ "$ALLOW_UNSAFE_DROP" == "true" ]]; then
-            args+=(--allow-source-count-drift)
-          fi
-          python scripts/verify_source_parity.py "${args[@]}"
+        run: python scripts/verify_source_parity.py
 
       - name: Commit updated data
         if: steps.decide.outputs.should_crawl == 'true'

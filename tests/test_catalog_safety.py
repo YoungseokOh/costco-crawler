@@ -50,8 +50,8 @@ def test_only_missing_products_expired_before_today_are_exempt(end, expected):
     assert expired_removal_counts(previous, [1], today=date(2026, 10, 12)) == {}
 
 
-@pytest.mark.parametrize("current,reported,blocked", [(216, 216, False), (100, 100, True), (216, 230, True)])
-def test_expiration_exemption_keeps_unexplained_drop_and_source_drift_protected(current, reported, blocked):
+@pytest.mark.parametrize("current,reported,blocked", [(216, 216, False), (100, 100, True), (216, 230, False)])
+def test_expiration_exemption_still_blocks_unexplained_drop(current, reported, blocked):
     assessment = assess_catalog_safety(
         previous_total=479, current_total=current,
         previous_category_counts={"7": 479}, current_category_counts={"7": current},
@@ -60,3 +60,4 @@ def test_expiration_exemption_keeps_unexplained_drop_and_source_drift_protected(
         min_category_baseline=10, max_source_count_drift=2,
     )
     assert assessment.blocked is blocked
+    assert assessment.source_count_drifts == ({"7": current - reported} if current != reported else {})

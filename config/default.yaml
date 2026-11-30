@@ -30,7 +30,7 @@ catalog_safety:
   max_total_drop_ratio: 0.20
   max_category_drop_ratio: 0.50
   min_category_baseline: 10
-  # saleSummary와 productList는 코코달인 내부 필터 때문에 1~2개 차이날 수 있다.
+  # saleSummary와 productList의 개수 차이가 이 값을 넘으면 경고를 기록한다.
   max_source_count_drift: 2
 
 storage:

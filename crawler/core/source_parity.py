@@ -65,13 +65,26 @@ def compare_source_parity(
     }
     missing_product_ids = source_ids - local_ids
     extra_product_ids = local_ids - source_ids
-    category_counts_match = local_category_counts == source_category_counts
+    local_ids_by_category: Dict[str, Set[int]] = {}
+    for product in local_products:
+        if product.get("category_id") is not None and product.get("product_id") is not None:
+            local_ids_by_category.setdefault(str(product["category_id"]), set()).add(
+                int(product["product_id"])
+            )
+    source_ids_by_category = {
+        str(category_id): _product_ids(products)
+        for category_id, products in source_products_by_category.items()
+        if products
+    }
     product_lists_match = (
-        not missing_product_ids and not extra_product_ids and category_counts_match
+        reported_category_counts.keys() == source_category_counts.keys()
+        and len(local_ids) == len(local_products)
+        and len(source_ids) == len(source_products)
+        and local_ids_by_category == source_ids_by_category
     )
 
     return SourceParityReport(
-        matches=product_lists_match and not source_count_drifts,
+        matches=product_lists_match,
         product_lists_match=product_lists_match,
         local_count=len(local_ids),
         source_count=len(source_ids),

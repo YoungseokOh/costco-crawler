@@ -453,6 +453,13 @@ class Fetcher:
                 max_source_count_drift=int(config.get('catalog_safety.max_source_count_drift', 2)),
             )
 
+            for category_id in sorted(safety_assessment.source_count_drifts):
+                print(
+                    '[WARN] Upstream summary count differs: '
+                    f'category={category_id} reported={snapshot.reported_category_counts[category_id]} '
+                    f'actual={snapshot.category_counts[category_id]}'
+                )
+
         safety_blocked = bool(safety_assessment and safety_assessment.blocked)
         should_crawl = update_detected and not safety_blocked
 
