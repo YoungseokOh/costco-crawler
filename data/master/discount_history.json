@@ -193478,5 +193478,447 @@
         "discount": 3000
       }
     ]
+  },
+  "12450": {
+    "product_id": 12450,
+    "product_name": "대봉감 4KG 원산지:국내산",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 15890,
+        "sale_price": 13490,
+        "discount": 2400
+      }
+    ]
+  },
+  "12449": {
+    "product_id": 12449,
+    "product_name": "미국산 냉동 돼지 찜갈비 3.0KG",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 36990,
+        "sale_price": 29490,
+        "discount": 7500
+      }
+    ]
+  },
+  "12462": {
+    "product_id": 12462,
+    "product_name": "포크립 돈육원산지 : 프랑스 KG당단가",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.13",
+        "normal_price": 0,
+        "sale_price": 25990,
+        "discount": 5000
+      }
+    ]
+  },
+  "12451": {
+    "product_id": 12451,
+    "product_name": "호박파이 PUMPKIN PIE",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 14990,
+        "sale_price": 9990,
+        "discount": 5000
+      }
+    ]
+  },
+  "12461": {
+    "product_id": 12461,
+    "product_name": "GREISINGER치즈프랭크 WITH베이컨 300GX2원산지 AUSTRIA",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 10990,
+        "sale_price": 8790,
+        "discount": 2200
+      }
+    ]
+  },
+  "12459": {
+    "product_id": 12459,
+    "product_name": "ZANETTI 마스카르포네 250GX3원산지이탈리아",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.03",
+        "normal_price": 14990,
+        "sale_price": 11990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12460": {
+    "product_id": 12460,
+    "product_name": "소바바 뿌리즈링순살치킨 1KG",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 18990,
+        "sale_price": 15990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12452": {
+    "product_id": 12452,
+    "product_name": "DEAMICO 양꼬치시즈닝 550G",
+    "category_name": "가공식품",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 9990,
+        "sale_price": 7990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12454": {
+    "product_id": 12454,
+    "product_name": "IPPUDO 하카타 라멘 120G X 4 + 128G X 4",
+    "category_name": "가공식품",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 14990,
+        "sale_price": 11990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12453": {
+    "product_id": 12453,
+    "product_name": "폰티 화이트발사믹 1L",
+    "category_name": "가공식품",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.13",
+        "normal_price": 8990,
+        "sale_price": 7290,
+        "discount": 1700
+      }
+    ]
+  },
+  "12455": {
+    "product_id": 12455,
+    "product_name": "햇반 동지팥죽 420G X 5",
+    "category_name": "가공식품",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 10990,
+        "sale_price": 9990,
+        "discount": 1000
+      }
+    ]
+  },
+  "12458": {
+    "product_id": 12458,
+    "product_name": "MEITO 로얄 밀크티 400G",
+    "category_name": "음료,주류",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 10990,
+        "sale_price": 9990,
+        "discount": 1000
+      }
+    ]
+  },
+  "12457": {
+    "product_id": 12457,
+    "product_name": "LE CHIC PATISSIER 쇼트브레드 쿠키 300G",
+    "category_name": "과자,간식",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.28",
+        "to_date": "2026.12.06",
+        "normal_price": 17990,
+        "sale_price": 15990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12456": {
+    "product_id": 12456,
+    "product_name": "ROKA 고다치즈비스킷 600G",
+    "category_name": "과자,간식",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.28",
+        "to_date": "2026.12.13",
+        "normal_price": 17990,
+        "sale_price": 14990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12438": {
+    "product_id": 12438,
+    "product_name": "MOOAS 무아스 가열식 가습기 4L MSH-L1",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 99900,
+        "sale_price": 79900,
+        "discount": 20000
+      }
+    ]
+  },
+  "12437": {
+    "product_id": 12437,
+    "product_name": "ODDANGLE 오드앵글 가습기 13.5L CT-H13617X",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.28",
+        "to_date": "2026.12.13",
+        "normal_price": 99990,
+        "sale_price": 79990,
+        "discount": 20000
+      }
+    ]
+  },
+  "12439": {
+    "product_id": 12439,
+    "product_name": "LOCK&LOCK 락앤락 트라이탄 밀폐용기 16P ( 뚜껑포함 )",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.20",
+        "normal_price": 33990,
+        "sale_price": 26990,
+        "discount": 7000
+      }
+    ]
+  },
+  "12443": {
+    "product_id": 12443,
+    "product_name": "BRENTWOOD 크리스마스 쿠션 1P",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.13",
+        "normal_price": 12990,
+        "sale_price": 9990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12447": {
+    "product_id": 12447,
+    "product_name": "COLUMBIA 남성구스다운재킷 M - XXL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.20",
+        "normal_price": 189990,
+        "sale_price": 149990,
+        "discount": 40000
+      }
+    ]
+  },
+  "12448": {
+    "product_id": 12448,
+    "product_name": "EPIGRAM 남성 부클니트폴로 S,M,L,XL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.20",
+        "normal_price": 44990,
+        "sale_price": 35990,
+        "discount": 9000
+      }
+    ]
+  },
+  "12446": {
+    "product_id": 12446,
+    "product_name": "LAP 여성 기모 조거 S/M, M/L ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.27",
+        "normal_price": 29990,
+        "sale_price": 23990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12445": {
+    "product_id": 12445,
+    "product_name": "LAP 여성 기모 후디 S/M, M/L ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.27",
+        "normal_price": 31990,
+        "sale_price": 25490,
+        "discount": 6500
+      }
+    ]
+  },
+  "12444": {
+    "product_id": 12444,
+    "product_name": "MONDETTA 여성 코듀로이후디 S,M,L ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.27",
+        "normal_price": 23990,
+        "sale_price": 18990,
+        "discount": 5000
+      }
+    ]
+  },
+  "12441": {
+    "product_id": 12441,
+    "product_name": "ANF 소프트 골드 시니어 애견사료 4.2KG (300G X 14)",
+    "category_name": "생활용품",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.13",
+        "normal_price": 39990,
+        "sale_price": 31990,
+        "discount": 8000
+      }
+    ]
+  },
+  "12440": {
+    "product_id": 12440,
+    "product_name": "SPEEDRACK 다용도 철제 선반 60 X 40 X 90CM",
+    "category_name": "생활용품",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.13",
+        "normal_price": 49990,
+        "sale_price": 39990,
+        "discount": 10000
+      }
+    ]
+  },
+  "12442": {
+    "product_id": 12442,
+    "product_name": "LOREAL 로레알 헤어 트리트먼트 280ML X 3개",
+    "category_name": "건강,미용",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 27990,
+        "sale_price": 21990,
+        "discount": 6000
+      }
+    ]
   }
 }
