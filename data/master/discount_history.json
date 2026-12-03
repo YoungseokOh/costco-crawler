@@ -23211,7 +23211,7 @@
     "product_name": "카프리썬 오렌지망고 200ML X 20",
     "category_name": "음료,주류",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-11-09",
+    "last_seen": "2026-11-30",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -23468,6 +23468,14 @@
         "normal_price": 10990,
         "sale_price": 8490,
         "discount": 2500
+      },
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.12.03",
+        "to_date": "2026.12.09",
+        "normal_price": 11490,
+        "sale_price": 9890,
+        "discount": 1600
       }
     ]
   },
@@ -133545,7 +133553,7 @@
     "product_name": "아워홈 갓석박지 1.5KG",
     "category_name": "냉장,냉동",
     "first_seen": "2026-05-11",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-11-30",
     "occurrences": [
       {
         "version": "2026-05-11",
@@ -133607,6 +133615,14 @@
         "version": "2026-11-16",
         "from_date": "2026.11.16",
         "to_date": "2026.11.22",
+        "normal_price": 14990,
+        "sale_price": 11990,
+        "discount": 3000
+      },
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.12.03",
+        "to_date": "2026.12.08",
         "normal_price": 14990,
         "sale_price": 11990,
         "discount": 3000
@@ -194249,6 +194265,176 @@
         "normal_price": 389900,
         "sale_price": 329900,
         "discount": 60000
+      }
+    ]
+  },
+  "12468": {
+    "product_id": 12468,
+    "product_name": "치즈베이글 8CT WATER BOILED SINGLE BAGLE 8-PACK",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.12.03",
+        "to_date": "2026.12.09",
+        "normal_price": 6490,
+        "sale_price": 4490,
+        "discount": 2000
+      }
+    ]
+  },
+  "12469": {
+    "product_id": 12469,
+    "product_name": "플레인베이글8CT WATER BOILED SINGLE BAGLE 8-PACK",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.12.03",
+        "to_date": "2026.12.09",
+        "normal_price": 6490,
+        "sale_price": 4490,
+        "discount": 2000
+      }
+    ]
+  },
+  "12472": {
+    "product_id": 12472,
+    "product_name": "FRATELLI BERETTA 롤앤고 85GX6 원산지 미국",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.13",
+        "normal_price": 19990,
+        "sale_price": 15990,
+        "discount": 4000
+      }
+    ]
+  },
+  "12470": {
+    "product_id": 12470,
+    "product_name": "TAIWAN BEER 대만 망고주 330ML X 6캔",
+    "category_name": "음료,주류",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.12.01",
+        "to_date": "2026.12.30",
+        "normal_price": 12990,
+        "sale_price": 9990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12471": {
+    "product_id": 12471,
+    "product_name": "THL 돌체3 무스카토 750ML",
+    "category_name": "음료,주류",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.12.01",
+        "to_date": "2026.12.07",
+        "normal_price": 15990,
+        "sale_price": 9990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12463": {
+    "product_id": 12463,
+    "product_name": "GEEK 긱 사방 난로 SGH-6905",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.12.02",
+        "to_date": "2026.12.06",
+        "normal_price": 49990,
+        "sale_price": 39990,
+        "discount": 10000
+      }
+    ]
+  },
+  "12466": {
+    "product_id": 12466,
+    "product_name": "퍼실 디스크캡슐세제 16.5G X 60 PACS",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.12.03",
+        "to_date": "2026.12.06",
+        "normal_price": 29490,
+        "sale_price": 23490,
+        "discount": 6000
+      }
+    ]
+  },
+  "12467": {
+    "product_id": 12467,
+    "product_name": "KENNETH COLE 나일론 플리스바지 30,32,34,36 ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.12.03",
+        "to_date": "2026.12.20",
+        "normal_price": 32990,
+        "sale_price": 25990,
+        "discount": 7000
+      }
+    ]
+  },
+  "12465": {
+    "product_id": 12465,
+    "product_name": "LEGO CLASSIC 크리에이티브 조립 가방#10713",
+    "category_name": "공구,문구",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.13",
+        "normal_price": 26990,
+        "sale_price": 21490,
+        "discount": 5500
+      }
+    ]
+  },
+  "12464": {
+    "product_id": 12464,
+    "product_name": "디즈니 DISNEY 보온 물 주머니 인형",
+    "category_name": "공구,문구",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "occurrences": [
+      {
+        "version": "2026-11-30",
+        "from_date": "2026.11.30",
+        "to_date": "2026.12.06",
+        "normal_price": 19990,
+        "sale_price": 15990,
+        "discount": 4000
       }
     ]
   }
