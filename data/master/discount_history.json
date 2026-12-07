@@ -2007,7 +2007,7 @@
     "product_name": "BIBIGO 수제만둣집 든든한섬만두 1408G",
     "category_name": "냉장,냉동",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -2192,6 +2192,14 @@
         "normal_price": 14990,
         "sale_price": 10990,
         "discount": 4000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 14990,
+        "sale_price": 12490,
+        "discount": 2500
       }
     ]
   },
@@ -3097,7 +3105,7 @@
     "product_name": "고메 소바바소이허니순살 1100G",
     "category_name": "냉장,냉동",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -3351,6 +3359,14 @@
         "version": "2026-11-30",
         "from_date": "2026.11.30",
         "to_date": "2026.12.06",
+        "normal_price": 18990,
+        "sale_price": 15990,
+        "discount": 3000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
         "normal_price": 18990,
         "sale_price": 15990,
         "discount": 3000
@@ -5115,7 +5131,7 @@
     "product_name": "롯데 의성마늘직꾸닭 100GX8",
     "category_name": "냉장,냉동",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -5185,6 +5201,14 @@
         "version": "2026-11-16",
         "from_date": "2026.11.16",
         "to_date": "2026.11.22",
+        "normal_price": 12790,
+        "sale_price": 9990,
+        "discount": 2800
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
         "normal_price": 12790,
         "sale_price": 9990,
         "discount": 2800
@@ -11969,7 +11993,7 @@
     "product_name": "농심 안성탕면 125G X 20",
     "category_name": "가공식품",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -12218,6 +12242,14 @@
         "normal_price": 13490,
         "sale_price": 12490,
         "discount": 1000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.16",
+        "normal_price": 13490,
+        "sale_price": 11790,
+        "discount": 1700
       }
     ]
   },
@@ -14472,7 +14504,7 @@
     "product_name": "비비고 김치볶음 150G X 10",
     "category_name": "가공식품",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -14614,6 +14646,14 @@
         "version": "2026-11-30",
         "from_date": "2026.11.30",
         "to_date": "2026.12.06",
+        "normal_price": 21490,
+        "sale_price": 18990,
+        "discount": 2500
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
         "normal_price": 21490,
         "sale_price": 18990,
         "discount": 2500
@@ -33501,7 +33541,7 @@
     "product_name": "크리넥스 위생행주 100매",
     "category_name": "주방,욕실",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-10-19",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -33670,6 +33710,14 @@
         "normal_price": 19790,
         "sale_price": 14790,
         "discount": 5000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 19790,
+        "sale_price": 14990,
+        "discount": 4800
       }
     ]
   },
@@ -41165,7 +41213,7 @@
     "product_name": "커클랜드 시그니춰 다목적 렌즈관리용액 473ML X 3",
     "category_name": "건강,미용",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-11-09",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -41283,6 +41331,14 @@
         "version": "2026-11-09",
         "from_date": "2026.11.02",
         "to_date": "2026.11.15",
+        "normal_price": 13990,
+        "sale_price": 10990,
+        "discount": 3000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
         "normal_price": 13990,
         "sale_price": 10990,
         "discount": 3000
@@ -64649,7 +64705,7 @@
     "product_name": "하림 치킨 너겟 1500 G",
     "category_name": "냉장,냉동",
     "first_seen": "2026-03-02",
-    "last_seen": "2026-11-09",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-03-02",
@@ -64807,6 +64863,14 @@
         "version": "2026-11-09",
         "from_date": "2026.11.02",
         "to_date": "2026.11.15",
+        "normal_price": 15390,
+        "sale_price": 11990,
+        "discount": 3400
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
         "normal_price": 15390,
         "sale_price": 11990,
         "discount": 3400
@@ -69385,7 +69449,7 @@
     "product_name": "라브아 섬유유연제 프랑지파니&가이악 4L",
     "category_name": "주방,욕실",
     "first_seen": "2026-03-02",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-03-02",
@@ -69479,6 +69543,14 @@
         "version": "2026-11-16",
         "from_date": "2026.11.16",
         "to_date": "2026.11.22",
+        "normal_price": 22990,
+        "sale_price": 17990,
+        "discount": 5000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
         "normal_price": 22990,
         "sale_price": 17990,
         "discount": 5000
@@ -87164,7 +87236,7 @@
     "product_name": "CENOVIS 코엔자임큐텐 600MG X 90캡슐",
     "category_name": "건강,미용",
     "first_seen": "2026-03-16",
-    "last_seen": "2026-11-02",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-03-16",
@@ -87258,6 +87330,14 @@
         "version": "2026-11-02",
         "from_date": "2026.10.26",
         "to_date": "2026.11.08",
+        "normal_price": 29990,
+        "sale_price": 23990,
+        "discount": 6000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
         "normal_price": 29990,
         "sale_price": 23990,
         "discount": 6000
@@ -101138,7 +101218,7 @@
     "product_name": "FIREFOLKS파이어포스 바베큐 석쇠 5 개",
     "category_name": "생활용품",
     "first_seen": "2026-03-16",
-    "last_seen": "2026-11-02",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-03-16",
@@ -101256,6 +101336,14 @@
         "version": "2026-11-02",
         "from_date": "2026.10.19",
         "to_date": "2026.11.08",
+        "normal_price": 19990,
+        "sale_price": 14990,
+        "discount": 5000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.27",
         "normal_price": 19990,
         "sale_price": 14990,
         "discount": 5000
@@ -105745,7 +105833,7 @@
     "product_name": "빙그레 더단백 단백질칩 520G / 65G X 8",
     "category_name": "과자,간식",
     "first_seen": "2026-03-30",
-    "last_seen": "2026-10-26",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-03-30",
@@ -105791,6 +105879,14 @@
         "version": "2026-10-26",
         "from_date": "2026.10.19",
         "to_date": "2026.11.01",
+        "normal_price": 15990,
+        "sale_price": 13490,
+        "discount": 2500
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
         "normal_price": 15990,
         "sale_price": 13490,
         "discount": 2500
@@ -119899,7 +119995,7 @@
     "product_name": "GNC 트리플블렌드프로틴 2KG,초콜릿맛",
     "category_name": "건강,미용",
     "first_seen": "2026-04-13",
-    "last_seen": "2026-11-02",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-04-13",
@@ -119993,6 +120089,14 @@
         "version": "2026-11-02",
         "from_date": "2026.10.26",
         "to_date": "2026.11.08",
+        "normal_price": 84900,
+        "sale_price": 67900,
+        "discount": 17000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.05",
+        "to_date": "2026.12.20",
         "normal_price": 84900,
         "sale_price": 67900,
         "discount": 17000
@@ -131069,7 +131173,7 @@
     "product_name": "농심 신라면 블랙 134G X 16",
     "category_name": "가공식품",
     "first_seen": "2026-04-27",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-04-27",
@@ -131283,6 +131387,14 @@
         "version": "2026-11-30",
         "from_date": "2026.11.23",
         "to_date": "2026.12.06",
+        "normal_price": 18990,
+        "sale_price": 14990,
+        "discount": 4000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
         "normal_price": 18990,
         "sale_price": 14990,
         "discount": 4000
@@ -164702,7 +164814,7 @@
     "product_name": "URBANI TARTUFI 화이트 트러플 소금 100G X 2",
     "category_name": "가공식품",
     "first_seen": "2026-07-27",
-    "last_seen": "2026-09-14",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-07-27",
@@ -164719,6 +164831,14 @@
         "normal_price": 24990,
         "sale_price": 18990,
         "discount": 6000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 24990,
+        "sale_price": 21990,
+        "discount": 3000
       }
     ]
   },
@@ -185792,7 +185912,7 @@
     "product_name": "맥스봉 치즈플러스 40G X 33",
     "category_name": "과자,간식",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-10-19",
@@ -185838,6 +185958,14 @@
         "version": "2026-11-30",
         "from_date": "2026.11.30",
         "to_date": "2026.12.06",
+        "normal_price": 15990,
+        "sale_price": 13990,
+        "discount": 2000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
         "normal_price": 15990,
         "sale_price": 13990,
         "discount": 2000
@@ -189637,7 +189765,7 @@
     "product_name": "크리스마스 장식 진저브레드 패밀리 3개 / 1세트",
     "category_name": "공구,문구",
     "first_seen": "2026-10-26",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-10-26",
@@ -189677,6 +189805,14 @@
         "to_date": "2026.12.06",
         "normal_price": 69990,
         "sale_price": 55990,
+        "discount": 14000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 63990,
+        "sale_price": 49990,
         "discount": 14000
       }
     ]
@@ -198032,6 +198168,720 @@
         "normal_price": 19990,
         "sale_price": 15990,
         "discount": 4000
+      }
+    ]
+  },
+  "12493": {
+    "product_id": 12493,
+    "product_name": "우리향 (1.5KG) 원산지 : 국내산",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 19990,
+        "sale_price": 16990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12494": {
+    "product_id": 12494,
+    "product_name": "자몽 1 박스 (3.5KG이상) 원산지 : 미국(USA)",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 19990,
+        "sale_price": 16990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12495": {
+    "product_id": 12495,
+    "product_name": "포르투갈타르트 16CT/PACK",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 10990,
+        "sale_price": 9490,
+        "discount": 1500
+      }
+    ]
+  },
+  "12505": {
+    "product_id": 12505,
+    "product_name": "CHATEAU FOUGERES 브리오슈 트리 260G",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 12990,
+        "sale_price": 10490,
+        "discount": 2500
+      }
+    ]
+  },
+  "4879": {
+    "product_id": 4879,
+    "product_name": "KIRKLAND SIGNATURE 아이스크림 바 91.6ML X 18개",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.27",
+        "normal_price": 18990,
+        "sale_price": 15490,
+        "discount": 3500
+      }
+    ]
+  },
+  "12507": {
+    "product_id": 12507,
+    "product_name": "고메 일품탕수육 900G",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.04",
+        "to_date": "2026.12.13",
+        "normal_price": 15990,
+        "sale_price": 13490,
+        "discount": 2500
+      }
+    ]
+  },
+  "12511": {
+    "product_id": 12511,
+    "product_name": "동원 리얼관자크랩스 72G X 6",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.05",
+        "to_date": "2026.12.09",
+        "normal_price": 13990,
+        "sale_price": 10990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12504": {
+    "product_id": 12504,
+    "product_name": "서울우유 파머스그릭 128G X 12 (그래놀라)",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 13990,
+        "sale_price": 11390,
+        "discount": 2600
+      }
+    ]
+  },
+  "12506": {
+    "product_id": 12506,
+    "product_name": "엠즈베이커즈 크레이프 바움 쿠키앤크림 1KG",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 18990,
+        "sale_price": 15190,
+        "discount": 3800
+      }
+    ]
+  },
+  "12509": {
+    "product_id": 12509,
+    "product_name": "오마뎅 꼬치어묵 & 물떡 1,080G",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 14990,
+        "sale_price": 12990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12508": {
+    "product_id": 12508,
+    "product_name": "오마뎅 밀떡볶이 432G X 4",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 14990,
+        "sale_price": 12990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12510": {
+    "product_id": 12510,
+    "product_name": "오마뎅 풍년방앗간 떡꼬치 330G X 4",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 14990,
+        "sale_price": 12990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12497": {
+    "product_id": 12497,
+    "product_name": "DORLY 베트남쌀국수 61G X 12 (소고기맛)",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 11990,
+        "sale_price": 9990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12498": {
+    "product_id": 12498,
+    "product_name": "백제 황금해물 누룽지탕 101.5G X 6",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 13990,
+        "sale_price": 11990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12496": {
+    "product_id": 12496,
+    "product_name": "유동 자연산 골뱅이 300G X 3",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.04",
+        "to_date": "2026.12.13",
+        "normal_price": 20790,
+        "sale_price": 18790,
+        "discount": 2000
+      }
+    ]
+  },
+  "12503": {
+    "product_id": 12503,
+    "product_name": "또깍 데 라라 엠포르다 750ML",
+    "category_name": "음료,주류",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.06",
+        "to_date": "2026.12.26",
+        "normal_price": 24990,
+        "sale_price": 15990,
+        "discount": 9000
+      }
+    ]
+  },
+  "12502": {
+    "product_id": 12502,
+    "product_name": "프리츠 하그 리슬링 750ML",
+    "category_name": "음료,주류",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 29990,
+        "sale_price": 23990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12501": {
+    "product_id": 12501,
+    "product_name": "TERAROSA 디카페인 드립백 10G X 33",
+    "category_name": "커피,차",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 32990,
+        "sale_price": 28490,
+        "discount": 4500
+      }
+    ]
+  },
+  "12499": {
+    "product_id": 12499,
+    "product_name": "PRANA 유기농오버나이트치아앤오트800G",
+    "category_name": "과자,간식",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 11490,
+        "sale_price": 9990,
+        "discount": 1500
+      }
+    ]
+  },
+  "12500": {
+    "product_id": 12500,
+    "product_name": "TRIKO 우베크런치롤 1KG",
+    "category_name": "과자,간식",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 15990,
+        "sale_price": 13590,
+        "discount": 2400
+      }
+    ]
+  },
+  "12475": {
+    "product_id": 12475,
+    "product_name": "MOOAS 무아스 진공 흡착 스팀 다리미 MIVS1",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.03",
+        "to_date": "2026.12.08",
+        "normal_price": 79900,
+        "sale_price": 63900,
+        "discount": 16000
+      }
+    ]
+  },
+  "12477": {
+    "product_id": 12477,
+    "product_name": "YAMAHA 야마하 디지털피아노",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.11.23",
+        "to_date": "2026.12.20",
+        "normal_price": 999000,
+        "sale_price": 919000,
+        "discount": 80000
+      }
+    ]
+  },
+  "12473": {
+    "product_id": 12473,
+    "product_name": "ZENOS QLED TV 43형 108CM",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 379900,
+        "sale_price": 339900,
+        "discount": 40000
+      }
+    ]
+  },
+  "12474": {
+    "product_id": 12474,
+    "product_name": "ZENOS QLED TV 55형 138CM",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 499900,
+        "sale_price": 449900,
+        "discount": 50000
+      }
+    ]
+  },
+  "12476": {
+    "product_id": 12476,
+    "product_name": "ZESPA 제스파 마사지건 그레이 BLDC 모터",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 54990,
+        "sale_price": 43990,
+        "discount": 11000
+      }
+    ]
+  },
+  "12479": {
+    "product_id": 12479,
+    "product_name": "ASOBU 아소부 세라믹 콤보세트2PK 360ML + 600ML",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.01",
+        "to_date": "2026.12.13",
+        "normal_price": 31990,
+        "sale_price": 25490,
+        "discount": 6500
+      }
+    ]
+  },
+  "12478": {
+    "product_id": 12478,
+    "product_name": "TEFAL 테팔 멀티팬 24CM 프랑스 산",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.27",
+        "normal_price": 43990,
+        "sale_price": 34990,
+        "discount": 9000
+      }
+    ]
+  },
+  "12513": {
+    "product_id": 12513,
+    "product_name": "DIADORA 성인 방한 부츠 230 - 280MM SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.27",
+        "normal_price": 49990,
+        "sale_price": 39990,
+        "discount": 10000
+      }
+    ]
+  },
+  "12492": {
+    "product_id": 12492,
+    "product_name": "FILA 키즈플리스 조거 130 - 165 ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.27",
+        "normal_price": 23990,
+        "sale_price": 18990,
+        "discount": 5000
+      }
+    ]
+  },
+  "12491": {
+    "product_id": 12491,
+    "product_name": "GUESS 남성 파자마 세트 M - XXL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.27",
+        "normal_price": 28990,
+        "sale_price": 22990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12484": {
+    "product_id": 12484,
+    "product_name": "HOUSE&HOME 인조 퍼 쿠션 50X50CM",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 15490,
+        "sale_price": 12490,
+        "discount": 3000
+      }
+    ]
+  },
+  "12514": {
+    "product_id": 12514,
+    "product_name": "NEPA 여성 구스다운자켓 S,M,L,XL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.27",
+        "normal_price": 149900,
+        "sale_price": 119900,
+        "discount": 30000
+      }
+    ]
+  },
+  "12490": {
+    "product_id": 12490,
+    "product_name": "NEPA 여성 다운베스트 S,M,L,XL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.27",
+        "normal_price": 79900,
+        "sale_price": 63900,
+        "discount": 16000
+      }
+    ]
+  },
+  "12487": {
+    "product_id": 12487,
+    "product_name": "OUTDOOR PRODUCTS 이어플랩 버킷햇 FREE SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 20990,
+        "sale_price": 16490,
+        "discount": 4500
+      }
+    ]
+  },
+  "12489": {
+    "product_id": 12489,
+    "product_name": "SOCKSTOP 통파일 양말 6족 FREE SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 12990,
+        "sale_price": 9990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12483": {
+    "product_id": 12483,
+    "product_name": "썸니아 착번 극세사 이불 싱글사이즈/160X210CM",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 54990,
+        "sale_price": 43990,
+        "discount": 11000
+      }
+    ]
+  },
+  "12488": {
+    "product_id": 12488,
+    "product_name": "트라이엄프 기모 타이즈2매 FREE (M/L)사이즈",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 9990,
+        "sale_price": 7490,
+        "discount": 2500
+      }
+    ]
+  },
+  "12485": {
+    "product_id": 12485,
+    "product_name": "LUNAROVER 여행가방 51CM (20)",
+    "category_name": "생활용품",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 99990,
+        "sale_price": 79990,
+        "discount": 20000
+      }
+    ]
+  },
+  "12512": {
+    "product_id": 12512,
+    "product_name": "매직캔 매직롤 280 리필 27L X 10개",
+    "category_name": "생활용품",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 17990,
+        "sale_price": 15290,
+        "discount": 2700
+      }
+    ]
+  },
+  "12481": {
+    "product_id": 12481,
+    "product_name": "CENTELLIAN 24+ 마데카 앰플 PRO 30ML X 2",
+    "category_name": "건강,미용",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 29990,
+        "sale_price": 23990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12480": {
+    "product_id": 12480,
+    "product_name": "NIVEA 니베아 리페어 앤 케어 바디로션 591ML X 2",
+    "category_name": "건강,미용",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
+        "normal_price": 21990,
+        "sale_price": 17490,
+        "discount": 4500
+      }
+    ]
+  },
+  "12482": {
+    "product_id": 12482,
+    "product_name": "랩신 항균 스프레이 410ML X 3",
+    "category_name": "건강,미용",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.20",
+        "normal_price": 16990,
+        "sale_price": 13590,
+        "discount": 3400
       }
     ]
   }
