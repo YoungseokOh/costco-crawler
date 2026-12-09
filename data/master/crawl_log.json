@@ -1,17 +1,17 @@
 {
   "last_notice_hash": "76a257fed90f0597c664e3e49ef4421d",
-  "last_crawl_at": "2026-12-08T16:25:05.336694",
-  "products_count": 485,
-  "last_catalog_hash": "e50ea72226d342f7f286f803bac2388d0204783410ccdb826660d7258b340621",
-  "last_catalog_count": 485,
+  "last_crawl_at": "2026-12-09T16:28:54.441015",
+  "products_count": 478,
+  "last_catalog_hash": "e9f2aa4c16e2e34f97b604b8495273ac1867a875148e700d096507e7b4fe2a4f",
+  "last_catalog_count": 478,
   "check_reason": "catalog_changed",
-  "last_check_at": "2026-12-08T16:25:05.336694",
+  "last_check_at": "2026-12-09T16:28:54.441015",
   "last_min_from_date": "2026-05-04",
   "last_category_counts": {
-    "7": 29,
-    "9": 65,
+    "7": 27,
+    "9": 62,
     "10": 59,
-    "11": 51,
+    "11": 50,
     "8": 8,
     "12": 30,
     "1": 23,
@@ -19,6 +19,6 @@
     "3": 71,
     "4": 34,
     "5": 58,
-    "6": 18
+    "6": 17
   }
 }
