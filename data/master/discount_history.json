@@ -199146,5 +199146,141 @@
         "discount": 12000
       }
     ]
+  },
+  "12524": {
+    "product_id": 12524,
+    "product_name": "건고추 (1.8KG) 원산지 : 국내산",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.13",
+        "normal_price": 48990,
+        "sale_price": 38990,
+        "discount": 10000
+      }
+    ]
+  },
+  "12525": {
+    "product_id": 12525,
+    "product_name": "ALLO 크리스피 그린피 240G / 30G X 8",
+    "category_name": "과자,간식",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.09",
+        "to_date": "2026.12.13",
+        "normal_price": 12990,
+        "sale_price": 10390,
+        "discount": 2600
+      }
+    ]
+  },
+  "12515": {
+    "product_id": 12515,
+    "product_name": "4BNK 와이드 무타공 키친타월 홀더 1P",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.27",
+        "normal_price": 13990,
+        "sale_price": 10990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12516": {
+    "product_id": 12516,
+    "product_name": "STAUB 스타우브 라이스 꼬꼬떼 16CM, 프랑스산",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.13",
+        "normal_price": 169990,
+        "sale_price": 134990,
+        "discount": 35000
+      }
+    ]
+  },
+  "12522": {
+    "product_id": 12522,
+    "product_name": "KIRKLAND SIGNATURE 플리스 후디 XS-L US SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.10",
+        "to_date": "2027.01.10",
+        "normal_price": 31990,
+        "sale_price": 19990,
+        "discount": 12000
+      }
+    ]
+  },
+  "12523": {
+    "product_id": 12523,
+    "product_name": "MILLET 남성 다운 재킷 95 - 110 ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.09",
+        "to_date": "2026.12.27",
+        "normal_price": 129990,
+        "sale_price": 99990,
+        "discount": 30000
+      }
+    ]
+  },
+  "12518": {
+    "product_id": 12518,
+    "product_name": "KIRKLAND SIGNATURE 비타민 C 500 정",
+    "category_name": "건강,미용",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.09",
+        "to_date": "2026.12.13",
+        "normal_price": 15490,
+        "sale_price": 12490,
+        "discount": 3000
+      }
+    ]
+  },
+  "12517": {
+    "product_id": 12517,
+    "product_name": "SKIN 1004 스킨 1004 센텔라 앰플 120ML X 2 + 30ML",
+    "category_name": "건강,미용",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.09",
+        "to_date": "2026.12.13",
+        "normal_price": 37990,
+        "sale_price": 29990,
+        "discount": 8000
+      }
+    ]
   }
 }
