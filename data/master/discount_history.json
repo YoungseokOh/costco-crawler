@@ -12813,7 +12813,7 @@
     "product_name": "동원 번데기 280G X 6",
     "category_name": "가공식품",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -12915,6 +12915,14 @@
         "version": "2026-11-30",
         "from_date": "2026.11.30",
         "to_date": "2026.12.06",
+        "normal_price": 13990,
+        "sale_price": 12490,
+        "discount": 1500
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.13",
         "normal_price": 13990,
         "sale_price": 12490,
         "discount": 1500
@@ -24366,7 +24374,7 @@
     "product_name": "코카콜라 제로 300ML X 24팩",
     "category_name": "음료,주류",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -24588,6 +24596,14 @@
         "version": "2026-11-30",
         "from_date": "2026.11.20",
         "to_date": "2026.12.06",
+        "normal_price": 23790,
+        "sale_price": 18990,
+        "discount": 4800
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.13",
         "normal_price": 23790,
         "sale_price": 18990,
         "discount": 4800
@@ -42846,7 +42862,7 @@
     "product_name": "자연을 품은 동물복지인증구운란 30개, 1050G",
     "category_name": "신선식품,빵",
     "first_seen": "2026-03-02",
-    "last_seen": "2026-11-09",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-03-02",
@@ -42887,6 +42903,14 @@
         "normal_price": 12990,
         "sale_price": 10590,
         "discount": 2400
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.09",
+        "to_date": "2026.12.20",
+        "normal_price": 12990,
+        "sale_price": 10390,
+        "discount": 2600
       }
     ]
   },
@@ -62660,7 +62684,7 @@
     "product_name": "불로초밀감 (2KG) 원산지 : 국내산",
     "category_name": "신선식품,빵",
     "first_seen": "2026-03-02",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-03-02",
@@ -62685,6 +62709,14 @@
         "normal_price": 26990,
         "sale_price": 22990,
         "discount": 4000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.10",
+        "normal_price": 23590,
+        "sale_price": 19990,
+        "discount": 3600
       }
     ]
   },
@@ -70037,7 +70069,7 @@
     "product_name": "페브리즈 공기탈취제 165G X 4개",
     "category_name": "주방,욕실",
     "first_seen": "2026-03-02",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-03-02",
@@ -70139,6 +70171,14 @@
         "version": "2026-11-23",
         "from_date": "2026.11.10",
         "to_date": "2026.11.29",
+        "normal_price": 14990,
+        "sale_price": 11990,
+        "discount": 3000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.13",
         "normal_price": 14990,
         "sale_price": 11990,
         "discount": 3000
@@ -73151,7 +73191,7 @@
     "product_name": "오므론 자동 전자 혈압계  모델명 HEM-7600T",
     "category_name": "건강,미용",
     "first_seen": "2026-03-02",
-    "last_seen": "2026-05-18",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-03-02",
@@ -73173,6 +73213,14 @@
         "version": "2026-05-18",
         "from_date": "2026.05.18",
         "to_date": "2026.05.24",
+        "normal_price": 149900,
+        "sale_price": 119900,
+        "discount": 30000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.07",
+        "to_date": "2026.12.13",
         "normal_price": 149900,
         "sale_price": 119900,
         "discount": 30000
@@ -121132,7 +121180,7 @@
     "product_name": "SNAKYARD 표고버섯 칩 300G",
     "category_name": "과자,간식",
     "first_seen": "2026-04-20",
-    "last_seen": "2026-04-20",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-04-20",
@@ -121141,6 +121189,14 @@
         "normal_price": 13990,
         "sale_price": 10990,
         "discount": 3000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.09",
+        "to_date": "2026.12.13",
+        "normal_price": 11990,
+        "sale_price": 9490,
+        "discount": 2500
       }
     ]
   },
@@ -128748,7 +128804,7 @@
     "product_name": "VONBEE 6년근 홍삼본 70ML X 30",
     "category_name": "건강,미용",
     "first_seen": "2026-04-27",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-04-27",
@@ -128850,6 +128906,14 @@
         "version": "2026-11-23",
         "from_date": "2026.11.16",
         "to_date": "2026.11.29",
+        "normal_price": 17490,
+        "sale_price": 13490,
+        "discount": 4000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.10",
+        "to_date": "2027.01.03",
         "normal_price": 17490,
         "sale_price": 13490,
         "discount": 4000
@@ -149090,7 +149154,7 @@
     "product_name": "스탁 콘데 까베르네 쇼비뇽 750ML",
     "category_name": "음료,주류",
     "first_seen": "2026-06-15",
-    "last_seen": "2026-06-15",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-06-15",
@@ -149099,6 +149163,14 @@
         "normal_price": 19790,
         "sale_price": 16790,
         "discount": 3000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.14",
+        "normal_price": 19790,
+        "sale_price": 14790,
+        "discount": 5000
       }
     ]
   },
@@ -165043,7 +165115,7 @@
     "product_name": "링티 쿨 가드 레몬맛 11.6G X 28(+물병)",
     "category_name": "커피,차",
     "first_seen": "2026-07-27",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-07-27",
@@ -165081,6 +165153,14 @@
         "version": "2026-11-23",
         "from_date": "2026.11.23",
         "to_date": "2026.11.29",
+        "normal_price": 28990,
+        "sale_price": 21990,
+        "discount": 7000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.09",
+        "to_date": "2026.12.20",
         "normal_price": 28990,
         "sale_price": 21990,
         "discount": 7000
@@ -170829,7 +170909,7 @@
     "product_name": "CADINA 감자 스틱 600G / 60G X 10PK",
     "category_name": "과자,간식",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-11-09",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-08-31",
@@ -170878,6 +170958,14 @@
         "normal_price": 16990,
         "sale_price": 13490,
         "discount": 3500
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.09",
+        "to_date": "2026.12.15",
+        "normal_price": 16990,
+        "sale_price": 13990,
+        "discount": 3000
       }
     ]
   },
@@ -176059,7 +176147,7 @@
     "product_name": "KITKAT 오리지널 초콜릿 756G/ 13.5G X 56",
     "category_name": "과자,간식",
     "first_seen": "2026-09-07",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-09-07",
@@ -176100,6 +176188,14 @@
         "normal_price": 17990,
         "sale_price": 14390,
         "discount": 3600
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.20",
+        "normal_price": 17990,
+        "sale_price": 14990,
+        "discount": 3000
       }
     ]
   },
@@ -179804,7 +179900,7 @@
     "product_name": "ROLLKITCHEN 롤키친 실리콘 푸드백 6P",
     "category_name": "주방,욕실",
     "first_seen": "2026-09-28",
-    "last_seen": "2026-10-05",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-09-28",
@@ -179818,6 +179914,14 @@
         "version": "2026-10-05",
         "from_date": "2026.09.28",
         "to_date": "2026.10.11",
+        "normal_price": 28990,
+        "sale_price": 22990,
+        "discount": 6000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.20",
         "normal_price": 28990,
         "sale_price": 22990,
         "discount": 6000
@@ -189015,7 +189119,7 @@
     "product_name": "LYDIA VINE 여성 캐시미어100% 가디건  SIZE S,M,L",
     "category_name": "의류,잡화",
     "first_seen": "2026-10-26",
-    "last_seen": "2026-11-02",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-10-26",
@@ -189032,6 +189136,14 @@
         "normal_price": 124990,
         "sale_price": 98990,
         "discount": 26000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.27",
+        "normal_price": 124990,
+        "sale_price": 89990,
+        "discount": 35000
       }
     ]
   },
@@ -190483,7 +190595,7 @@
     "product_name": "루마인홈 롤링 메모리폼토퍼 싱글/100X200X4CM",
     "category_name": "의류,잡화",
     "first_seen": "2026-10-26",
-    "last_seen": "2026-11-02",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-10-26",
@@ -190497,6 +190609,14 @@
         "version": "2026-11-02",
         "from_date": "2026.10.28",
         "to_date": "2026.11.08",
+        "normal_price": 119900,
+        "sale_price": 94900,
+        "discount": 25000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.10",
+        "to_date": "2026.12.27",
         "normal_price": 119900,
         "sale_price": 94900,
         "discount": 25000
@@ -191906,7 +192026,7 @@
     "product_name": "단감 1 봉 (1.8 KG이상) 원산지 : 국내산",
     "category_name": "신선식품,빵",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-11-02",
@@ -191931,6 +192051,14 @@
         "normal_price": 9990,
         "sale_price": 6790,
         "discount": 3200
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.09",
+        "to_date": "2026.12.13",
+        "normal_price": 8890,
+        "sale_price": 6890,
+        "discount": 2000
       }
     ]
   },
@@ -192238,7 +192366,7 @@
     "product_name": "크리스마스 장식 봉제인형 오너먼트 6개/ 1세트",
     "category_name": "공구,문구",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-11-02",
@@ -192263,6 +192391,14 @@
         "normal_price": 18990,
         "sale_price": 13990,
         "discount": 5000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.10",
+        "to_date": "2026.12.20",
+        "normal_price": 18990,
+        "sale_price": 14990,
+        "discount": 4000
       }
     ]
   },
@@ -192762,7 +192898,7 @@
     "product_name": "R.ROBOT 키즈 상하의 세트 110 - 145 ASIAN SIZE",
     "category_name": "의류,잡화",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-11-09",
@@ -192784,6 +192920,14 @@
         "version": "2026-11-23",
         "from_date": "2026.11.09",
         "to_date": "2026.11.29",
+        "normal_price": 29990,
+        "sale_price": 23990,
+        "discount": 6000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.09",
+        "to_date": "2026.12.27",
         "normal_price": 29990,
         "sale_price": 23990,
         "discount": 6000
@@ -193117,12 +193261,20 @@
     "product_name": "NEOFLAM 네오플램 전동 그라인더 2PK (USB 충전)",
     "category_name": "주방,욕실",
     "first_seen": "2026-11-09",
-    "last_seen": "2026-11-09",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-11-09",
         "from_date": "2026.11.10",
         "to_date": "2026.11.15",
+        "normal_price": 29990,
+        "sale_price": 23990,
+        "discount": 6000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.13",
         "normal_price": 29990,
         "sale_price": 23990,
         "discount": 6000
@@ -196482,12 +196634,20 @@
     "product_name": "KITKAT 말차 782G / 17G X 46",
     "category_name": "과자,간식",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-07",
     "occurrences": [
       {
         "version": "2026-11-23",
         "from_date": "2026.11.24",
         "to_date": "2026.11.29",
+        "normal_price": 19990,
+        "sale_price": 16990,
+        "discount": 3000
+      },
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.20",
         "normal_price": 19990,
         "sale_price": 16990,
         "discount": 3000
@@ -198882,6 +199042,108 @@
         "normal_price": 16990,
         "sale_price": 13590,
         "discount": 3400
+      }
+    ]
+  },
+  "3209": {
+    "product_id": 3209,
+    "product_name": "레드 체리 (907G) 원산지 : 칠레",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.10",
+        "to_date": "2026.12.13",
+        "normal_price": 21990,
+        "sale_price": 18990,
+        "discount": 3000
+      }
+    ]
+  },
+  "8839": {
+    "product_id": 8839,
+    "product_name": "아보카도(6개) 원산지:칠레",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.10",
+        "to_date": "2026.12.16",
+        "normal_price": 12990,
+        "sale_price": 10490,
+        "discount": 2500
+      }
+    ]
+  },
+  "3060": {
+    "product_id": 3060,
+    "product_name": "KIRKLAND SIGNATURE 냉동 딸기 2.72KG / 6LB",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.15",
+        "normal_price": 22490,
+        "sale_price": 19490,
+        "discount": 3000
+      }
+    ]
+  },
+  "2510": {
+    "product_id": 2510,
+    "product_name": "TROPICAL MARIA 망고 청크 2.27 KG",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.10",
+        "to_date": "2026.12.24",
+        "normal_price": 13990,
+        "sale_price": 10990,
+        "discount": 3000
+      }
+    ]
+  },
+  "5945": {
+    "product_id": 5945,
+    "product_name": "산타 마게리타 프로세코 750ML",
+    "category_name": "음료,주류",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.14",
+        "normal_price": 19990,
+        "sale_price": 14990,
+        "discount": 5000
+      }
+    ]
+  },
+  "10468": {
+    "product_id": 10468,
+    "product_name": "COOKEVER 쿡에버 통5중 뚝배기 세트 4P (뚜껑 포함)",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "occurrences": [
+      {
+        "version": "2026-12-07",
+        "from_date": "2026.12.08",
+        "to_date": "2026.12.20",
+        "normal_price": 56900,
+        "sale_price": 44900,
+        "discount": 12000
       }
     ]
   }
