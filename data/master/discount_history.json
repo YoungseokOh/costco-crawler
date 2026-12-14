@@ -203154,5 +203154,430 @@
         "discount": 26000
       }
     ]
+  },
+  "12548": {
+    "product_id": 12548,
+    "product_name": "대봉 곶감 (8-10입) 원산지 : 국내산",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
+        "normal_price": 19990,
+        "sale_price": 16990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12541": {
+    "product_id": 12541,
+    "product_name": "미니뺑오쇼콜라 20CT/PACK",
+    "category_name": "신선식품,빵",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
+        "normal_price": 9990,
+        "sale_price": 7990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12546": {
+    "product_id": 12546,
+    "product_name": "TROPICAL MARIA 냉동 아보카도 1KG",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.10",
+        "to_date": "2026.12.20",
+        "normal_price": 10990,
+        "sale_price": 8990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12543": {
+    "product_id": 12543,
+    "product_name": "MESSANA 파마산 치즈 227G X 2",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
+        "normal_price": 9490,
+        "sale_price": 7990,
+        "discount": 1500
+      }
+    ]
+  },
+  "12542": {
+    "product_id": 12542,
+    "product_name": "오뚜기 고소한 참기름 600ML",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
+        "normal_price": 13990,
+        "sale_price": 12790,
+        "discount": 1200
+      }
+    ]
+  },
+  "12544": {
+    "product_id": 12544,
+    "product_name": "칠갑농산 우리쌀떡국떡 160G X 15",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
+        "normal_price": 14990,
+        "sale_price": 11990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12545": {
+    "product_id": 12545,
+    "product_name": "BOURBON 블란츌 랑그드샤 620G / 124G X 5",
+    "category_name": "과자,간식",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
+        "normal_price": 23490,
+        "sale_price": 18890,
+        "discount": 4600
+      }
+    ]
+  },
+  "12526": {
+    "product_id": 12526,
+    "product_name": "DYSON 다이슨 무선청소기PENCILVAC 충전거치대 포함",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.12",
+        "to_date": "2026.12.27",
+        "normal_price": 549000,
+        "sale_price": 499000,
+        "discount": 50000
+      }
+    ]
+  },
+  "12528": {
+    "product_id": 12528,
+    "product_name": "NEOFLAM 네오플램 미니 텀블러 세트 2PK, 170ML",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
+        "normal_price": 18990,
+        "sale_price": 14990,
+        "discount": 4000
+      }
+    ]
+  },
+  "12527": {
+    "product_id": 12527,
+    "product_name": "TEFAL 테팔 아이스포스칼 3P 감자칼 포함",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.12",
+        "to_date": "2026.12.20",
+        "normal_price": 34990,
+        "sale_price": 27990,
+        "discount": 7000
+      }
+    ]
+  },
+  "12530": {
+    "product_id": 12530,
+    "product_name": "스카치브라이트 미세먼지 청소포 80매",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
+        "normal_price": 17990,
+        "sale_price": 14390,
+        "discount": 3600
+      }
+    ]
+  },
+  "12550": {
+    "product_id": 12550,
+    "product_name": "CRESSON 여성 모크넥 니트 S,M,L ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2027.01.10",
+        "normal_price": 29990,
+        "sale_price": 23990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12539": {
+    "product_id": 12539,
+    "product_name": "EPIGRAM 하프 터틀 니트 S,M,L,XL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2027.01.03",
+        "normal_price": 44990,
+        "sale_price": 35990,
+        "discount": 9000
+      }
+    ]
+  },
+  "12547": {
+    "product_id": 12547,
+    "product_name": "GOAL STUDIO 남성 플리스 조거 S,M,L,XL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2027.01.03",
+        "normal_price": 27990,
+        "sale_price": 23990,
+        "discount": 4000
+      }
+    ]
+  },
+  "12540": {
+    "product_id": 12540,
+    "product_name": "GOAL STUDIO 남성 플리스 후드 S,M,L,XL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2027.01.03",
+        "normal_price": 28990,
+        "sale_price": 22990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12549": {
+    "product_id": 12549,
+    "product_name": "JUICY COUTURE 여성 구스다운자켓 S/M,M/L ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2027.01.10",
+        "normal_price": 159990,
+        "sale_price": 127990,
+        "discount": 32000
+      }
+    ]
+  },
+  "12538": {
+    "product_id": 12538,
+    "product_name": "NEPA 여성 기모등산바지 S,M,L,XL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2027.01.10",
+        "normal_price": 38990,
+        "sale_price": 29990,
+        "discount": 9000
+      }
+    ]
+  },
+  "12534": {
+    "product_id": 12534,
+    "product_name": "호텔 그랜드 자가드 베개 2P 50X71CM",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2027.01.03",
+        "normal_price": 25490,
+        "sale_price": 19990,
+        "discount": 5500
+      }
+    ]
+  },
+  "12537": {
+    "product_id": 12537,
+    "product_name": "NEPA 패딩 넥워머 2개",
+    "category_name": "생활용품",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
+        "normal_price": 23990,
+        "sale_price": 18990,
+        "discount": 5000
+      }
+    ]
+  },
+  "12535": {
+    "product_id": 12535,
+    "product_name": "SWISS MILITARY 백 팩 26L",
+    "category_name": "생활용품",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
+        "normal_price": 49990,
+        "sale_price": 39990,
+        "discount": 10000
+      }
+    ]
+  },
+  "12536": {
+    "product_id": 12536,
+    "product_name": "TRIPEAN 압축 파우치 3종",
+    "category_name": "생활용품",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.11",
+        "to_date": "2026.12.27",
+        "normal_price": 27990,
+        "sale_price": 21990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12533": {
+    "product_id": 12533,
+    "product_name": "KIRKLAND SIGNATURE 비타민 D 150MG X 640캡슐",
+    "category_name": "건강,미용",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.18",
+        "normal_price": 11490,
+        "sale_price": 9490,
+        "discount": 2000
+      }
+    ]
+  },
+  "12532": {
+    "product_id": 12532,
+    "product_name": "KIRKLAND SIGNATURE 슈퍼오메가 3 R-TG 180CT",
+    "category_name": "건강,미용",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.12",
+        "to_date": "2026.12.20",
+        "normal_price": 25490,
+        "sale_price": 20490,
+        "discount": 5000
+      }
+    ]
+  },
+  "12529": {
+    "product_id": 12529,
+    "product_name": "AMOS 아모스 글라스데코 산리오 캐릭터즈 윈터",
+    "category_name": "공구,문구",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
+        "normal_price": 19990,
+        "sale_price": 15990,
+        "discount": 4000
+      }
+    ]
+  },
+  "12531": {
+    "product_id": 12531,
+    "product_name": "HIMOM 하이맘 밴드 세트",
+    "category_name": "공구,문구",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2027.01.03",
+        "normal_price": 12990,
+        "sale_price": 9990,
+        "discount": 3000
+      }
+    ]
   }
 }
