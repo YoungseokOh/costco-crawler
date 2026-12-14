@@ -3434,7 +3434,7 @@
     "product_name": "고메 소바바양념순살치킨 1100G",
     "category_name": "냉장,냉동",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -3704,6 +3704,14 @@
         "version": "2026-12-07",
         "from_date": "2026.12.07",
         "to_date": "2026.12.13",
+        "normal_price": 18990,
+        "sale_price": 15990,
+        "discount": 3000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
         "normal_price": 18990,
         "sale_price": 15990,
         "discount": 3000
@@ -13423,7 +13431,7 @@
     "product_name": "리챔 오리지널 2.22KG",
     "category_name": "가공식품",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -13701,6 +13709,14 @@
         "version": "2026-12-07",
         "from_date": "2026.11.30",
         "to_date": "2026.12.13",
+        "normal_price": 24990,
+        "sale_price": 21990,
+        "discount": 3000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
         "normal_price": 24990,
         "sale_price": 21990,
         "discount": 3000
@@ -19053,7 +19069,7 @@
     "product_name": "햇반 솥반 꿀약밥 210G X 6",
     "category_name": "가공식품",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -19339,6 +19355,14 @@
         "version": "2026-12-07",
         "from_date": "2026.12.07",
         "to_date": "2026.12.13",
+        "normal_price": 14990,
+        "sale_price": 12990,
+        "discount": 2000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
         "normal_price": 14990,
         "sale_price": 12990,
         "discount": 2000
@@ -28543,7 +28567,7 @@
     "product_name": "KINDER 킨더 조이 초콜릿 240G / 20G X12",
     "category_name": "과자,간식",
     "first_seen": "2026-02-23",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-02-23",
@@ -28637,6 +28661,14 @@
         "version": "2026-11-23",
         "from_date": "2026.11.16",
         "to_date": "2026.11.29",
+        "normal_price": 19990,
+        "sale_price": 15990,
+        "discount": 4000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
         "normal_price": 19990,
         "sale_price": 15990,
         "discount": 4000
@@ -46405,7 +46437,7 @@
     "product_name": "비비고 바지락칼국수 321G X 6",
     "category_name": "냉장,냉동",
     "first_seen": "2026-03-02",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-03-02",
@@ -46619,6 +46651,14 @@
         "version": "2026-12-07",
         "from_date": "2026.12.04",
         "to_date": "2026.12.13",
+        "normal_price": 18990,
+        "sale_price": 15990,
+        "discount": 3000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
         "normal_price": 18990,
         "sale_price": 15990,
         "discount": 3000
@@ -62131,7 +62171,7 @@
     "product_name": "HAAGEN-DAZS 미니컵 컬렉션 100ML X 10",
     "category_name": "냉장,냉동",
     "first_seen": "2026-03-02",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-03-02",
@@ -62241,6 +62281,14 @@
         "version": "2026-11-23",
         "from_date": "2026.11.19",
         "to_date": "2026.11.29",
+        "normal_price": 29990,
+        "sale_price": 24490,
+        "discount": 5500
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
         "normal_price": 29990,
         "sale_price": 24490,
         "discount": 5500
@@ -79959,7 +80007,7 @@
     "product_name": "비비고 남도 떡갈비 900G",
     "category_name": "냉장,냉동",
     "first_seen": "2026-03-16",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-03-16",
@@ -80181,6 +80229,14 @@
         "version": "2026-12-07",
         "from_date": "2026.12.04",
         "to_date": "2026.12.13",
+        "normal_price": 14990,
+        "sale_price": 12490,
+        "discount": 2500
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
         "normal_price": 14990,
         "sale_price": 12490,
         "discount": 2500
@@ -91334,7 +91390,7 @@
     "product_name": "ORIHIRO 과일 곤약 젤리 1,040G / 130G X 8",
     "category_name": "음료,주류",
     "first_seen": "2026-03-16",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-03-16",
@@ -91396,6 +91452,14 @@
         "version": "2026-11-23",
         "from_date": "2026.11.23",
         "to_date": "2026.11.29",
+        "normal_price": 14790,
+        "sale_price": 11790,
+        "discount": 3000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
         "normal_price": 14790,
         "sale_price": 11790,
         "discount": 3000
@@ -98264,7 +98328,7 @@
     "product_name": "WEMADE 밀크 쿠키 600G / 10G X 60",
     "category_name": "과자,간식",
     "first_seen": "2026-03-16",
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-03-16",
@@ -98286,6 +98350,14 @@
         "version": "2026-11-23",
         "from_date": "2026.11.23",
         "to_date": "2026.11.29",
+        "normal_price": 13790,
+        "sale_price": 10990,
+        "discount": 2800
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
         "normal_price": 13790,
         "sale_price": 10990,
         "discount": 2800
@@ -108031,7 +108103,7 @@
     "product_name": "창 겉커튼 380 X 230CM / 240CM",
     "category_name": "의류,잡화",
     "first_seen": "2026-03-30",
-    "last_seen": "2026-09-07",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-03-30",
@@ -108077,6 +108149,14 @@
         "version": "2026-09-07",
         "from_date": "2026.08.31",
         "to_date": "2026.09.13",
+        "normal_price": 169900,
+        "sale_price": 134900,
+        "discount": 35000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
         "normal_price": 169900,
         "sale_price": 134900,
         "discount": 35000
@@ -108088,7 +108168,7 @@
     "product_name": "창 겉커튼 520 X 230CM / 240CM",
     "category_name": "의류,잡화",
     "first_seen": "2026-03-30",
-    "last_seen": "2026-09-07",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-03-30",
@@ -108137,6 +108217,14 @@
         "normal_price": 199900,
         "sale_price": 159900,
         "discount": 40000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
+        "normal_price": 199900,
+        "sale_price": 159900,
+        "discount": 40000
       }
     ]
   },
@@ -108145,7 +108233,7 @@
     "product_name": "창 커튼 500 X 230CM / 240CM",
     "category_name": "의류,잡화",
     "first_seen": "2026-03-30",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-03-30",
@@ -108207,6 +108295,14 @@
         "version": "2026-11-16",
         "from_date": "2026.11.02",
         "to_date": "2026.11.22",
+        "normal_price": 104900,
+        "sale_price": 83900,
+        "discount": 21000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
         "normal_price": 104900,
         "sale_price": 83900,
         "discount": 21000
@@ -111924,7 +112020,7 @@
     "product_name": "창 겉커튼 650 X 230CM / 240CM",
     "category_name": "의류,잡화",
     "first_seen": "2026-03-30",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-03-30",
@@ -111986,6 +112082,14 @@
         "version": "2026-11-16",
         "from_date": "2026.11.02",
         "to_date": "2026.11.22",
+        "normal_price": 239900,
+        "sale_price": 189900,
+        "discount": 50000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
         "normal_price": 239900,
         "sale_price": 189900,
         "discount": 50000
@@ -169069,7 +169173,7 @@
     "product_name": "P&G GAIN 액상세탁세제 5.02L / 159회분",
     "category_name": "주방,욕실",
     "first_seen": "2026-08-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-08-03",
@@ -169107,6 +169211,14 @@
         "version": "2026-12-07",
         "from_date": "2026.12.07",
         "to_date": "2026.12.13",
+        "normal_price": 27990,
+        "sale_price": 21990,
+        "discount": 6000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
         "normal_price": 27990,
         "sale_price": 21990,
         "discount": 6000
@@ -171639,7 +171751,7 @@
     "product_name": "청정원 순창 100%국산 고추장 1KG X 2",
     "category_name": "가공식품",
     "first_seen": "2026-08-17",
-    "last_seen": "2026-11-16",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-08-17",
@@ -171688,6 +171800,14 @@
         "normal_price": 20990,
         "sale_price": 15990,
         "discount": 5000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
+        "normal_price": 20990,
+        "sale_price": 17590,
+        "discount": 3400
       }
     ]
   },
@@ -173178,7 +173298,7 @@
     "product_name": "백설 알룰로스 분말 1.5KG",
     "category_name": "가공식품",
     "first_seen": "2026-08-31",
-    "last_seen": "2026-09-14",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-08-31",
@@ -173203,6 +173323,14 @@
         "normal_price": 12990,
         "sale_price": 9990,
         "discount": 3000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
+        "normal_price": 12990,
+        "sale_price": 10990,
+        "discount": 2000
       }
     ]
   },
@@ -188779,7 +188907,7 @@
     "product_name": "스카치브라이트 베이킹소다 물걸레 청소포 50매",
     "category_name": "주방,욕실",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-10-19",
@@ -188809,6 +188937,14 @@
         "version": "2026-11-30",
         "from_date": "2026.11.23",
         "to_date": "2026.12.06",
+        "normal_price": 17990,
+        "sale_price": 14390,
+        "discount": 3600
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.27",
         "normal_price": 17990,
         "sale_price": 14390,
         "discount": 3600
@@ -190662,7 +190798,7 @@
     "product_name": "크리스마스 장식 강아지 모형 높이 65CM",
     "category_name": "공구,문구",
     "first_seen": "2026-10-26",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-10-26",
@@ -190703,6 +190839,14 @@
         "normal_price": 66990,
         "sale_price": 51990,
         "discount": 15000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.12",
+        "to_date": "2026.12.20",
+        "normal_price": 66990,
+        "sale_price": 39990,
+        "discount": 27000
       }
     ]
   },
@@ -197643,7 +197787,7 @@
     "product_name": "HARIBO 와플 모양 젤리 1050G / 175G X 6",
     "category_name": "과자,간식",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-11-16",
@@ -197676,6 +197820,14 @@
         "normal_price": 19990,
         "sale_price": 15990,
         "discount": 4000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
+        "normal_price": 17990,
+        "sale_price": 11990,
+        "discount": 6000
       }
     ]
   },
@@ -199410,7 +199562,7 @@
     "product_name": "크리스마스 장식 산타와 핫초코 2개 / 1세트",
     "category_name": "공구,문구",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-14",
     "occurrences": [
       {
         "version": "2026-11-23",
@@ -199427,6 +199579,14 @@
         "normal_price": 39990,
         "sale_price": 29990,
         "discount": 10000
+      },
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.14",
+        "to_date": "2026.12.20",
+        "normal_price": 34990,
+        "sale_price": 14990,
+        "discount": 20000
       }
     ]
   },
