@@ -1,0 +1,32 @@
+{
+  "version": "2026-12-14",
+  "storage_version": "2026-12-14--3128b05b6199",
+  "source_update_date": "2026-12-14",
+  "catalog_revision": "sha256:3128b05b619938108da41c22f43e657ccc0733dc3a5ddb4dcf7b23beceaa3cb4",
+  "data_revision": "sha256:8fac4d94a2497ca8cf8d31556a8bb65f39b0f8c62fd70ac8b5c2a25c1ddb0ed5",
+  "created_at": "2026-12-16T16:24:27.668436",
+  "discount_period": {
+    "from": "2025.12.14",
+    "to": "2027.01.10"
+  },
+  "stats": {
+    "products_count": 480,
+    "images_count": 480,
+    "images_downloaded": 480,
+    "images_failed": 0,
+    "new_products": 0,
+    "returning_products": 0,
+    "continuing_products": 480,
+    "categories_count": 12
+  },
+  "files": {
+    "products": "products.json",
+    "categories": "categories.json",
+    "images_dir": "images/products/"
+  },
+  "checksum": {
+    "products": "sha256:8fac4d94a2497ca8cf8d31556a8bb65f39b0f8c62fd70ac8b5c2a25c1ddb0ed5"
+  },
+  "previous_version": "2026-12-14--a090b3778375",
+  "next_crawl_suggested": "2026-12-21"
+}
