@@ -204210,5 +204210,277 @@
         "discount": 7000
       }
     ]
+  },
+  "12562": {
+    "product_id": 12562,
+    "product_name": "PB FIT 땅콩 파우더 680G",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.16",
+        "to_date": "2026.12.20",
+        "normal_price": 12990,
+        "sale_price": 9990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12563": {
+    "product_id": 12563,
+    "product_name": "백제 라구파스타 330G X 4",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.17",
+        "to_date": "2026.12.20",
+        "normal_price": 12990,
+        "sale_price": 10990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12554": {
+    "product_id": 12554,
+    "product_name": "신신제약 신신파프 쿨 5매X 5 , 25매",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.17",
+        "to_date": "2026.12.20",
+        "normal_price": 11490,
+        "sale_price": 9990,
+        "discount": 1500
+      }
+    ]
+  },
+  "12555": {
+    "product_id": 12555,
+    "product_name": "신신제약 신신파프 핫 5매X 5 , 25매",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.17",
+        "to_date": "2026.12.20",
+        "normal_price": 11490,
+        "sale_price": 9990,
+        "discount": 1500
+      }
+    ]
+  },
+  "12561": {
+    "product_id": 12561,
+    "product_name": "나가타니엔 후리카케 10팩",
+    "category_name": "음료,주류",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.16",
+        "to_date": "2026.12.27",
+        "normal_price": 18990,
+        "sale_price": 15190,
+        "discount": 3800
+      }
+    ]
+  },
+  "12551": {
+    "product_id": 12551,
+    "product_name": "모모스커피 네스프레소 호환 커피 캡슐 60P",
+    "category_name": "커피,차",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.17",
+        "to_date": "2026.12.20",
+        "normal_price": 32990,
+        "sale_price": 25990,
+        "discount": 7000
+      }
+    ]
+  },
+  "12564": {
+    "product_id": 12564,
+    "product_name": "KELSEN 데니쉬 버터 쿠키 1.361KG",
+    "category_name": "과자,간식",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.16",
+        "to_date": "2026.12.20",
+        "normal_price": 19490,
+        "sale_price": 16290,
+        "discount": 3200
+      }
+    ]
+  },
+  "12565": {
+    "product_id": 12565,
+    "product_name": "트루나 군고구마빠 50G X 24",
+    "category_name": "과자,간식",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.17",
+        "to_date": "2026.12.20",
+        "normal_price": 24990,
+        "sale_price": 22990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12553": {
+    "product_id": 12553,
+    "product_name": "KIRKLAND SIGNATURE 종이타월 160매 X 12롤,2겹",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.17",
+        "to_date": "2026.12.17",
+        "normal_price": 23990,
+        "sale_price": 19190,
+        "discount": 4800
+      }
+    ]
+  },
+  "12552": {
+    "product_id": 12552,
+    "product_name": "NEOFLAM 네오플램 세라믹 쿠커블웨어 5P (뚜껑포함)",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.15",
+        "to_date": "2026.12.20",
+        "normal_price": 67990,
+        "sale_price": 53990,
+        "discount": 14000
+      }
+    ]
+  },
+  "12558": {
+    "product_id": 12558,
+    "product_name": "ANSICH 여성 구스다운자켓 S,M,L ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.16",
+        "to_date": "2027.01.03",
+        "normal_price": 99900,
+        "sale_price": 79900,
+        "discount": 20000
+      }
+    ]
+  },
+  "12566": {
+    "product_id": 12566,
+    "product_name": "BE 코코넛 워터 1L X 6",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.16",
+        "to_date": "2026.12.20",
+        "normal_price": 19990,
+        "sale_price": 16990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12559": {
+    "product_id": 12559,
+    "product_name": "BRENTWOOD 남성 셔닐 풀집 S,M,L,XL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.15",
+        "to_date": "2027.01.03",
+        "normal_price": 54990,
+        "sale_price": 42990,
+        "discount": 12000
+      }
+    ]
+  },
+  "12560": {
+    "product_id": 12560,
+    "product_name": "BRENTWOOD 남성캐주얼바지 32 - 38 ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.15",
+        "to_date": "2027.01.03",
+        "normal_price": 39990,
+        "sale_price": 29990,
+        "discount": 10000
+      }
+    ]
+  },
+  "12556": {
+    "product_id": 12556,
+    "product_name": "FRYE 인조 퍼 담요 152X177CM",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.16",
+        "to_date": "2027.01.03",
+        "normal_price": 46990,
+        "sale_price": 36990,
+        "discount": 10000
+      }
+    ]
+  },
+  "12557": {
+    "product_id": 12557,
+    "product_name": "NEPA 리버서블 비니 S/M, M/L",
+    "category_name": "생활용품",
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "occurrences": [
+      {
+        "version": "2026-12-14",
+        "from_date": "2026.12.15",
+        "to_date": "2026.12.27",
+        "normal_price": 19990,
+        "sale_price": 15990,
+        "discount": 4000
+      }
+    ]
   }
 }
