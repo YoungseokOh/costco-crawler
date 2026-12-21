@@ -208505,5 +208505,889 @@
         "discount": 2200
       }
     ]
+  },
+  "12615": {
+    "product_id": 12615,
+    "product_name": "인생우거지 순살감자탕 1.2KG X 2EA(4인분)",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2026.12.27",
+        "normal_price": 19990,
+        "sale_price": 15990,
+        "discount": 4000
+      }
+    ]
+  },
+  "12614": {
+    "product_id": 12614,
+    "product_name": "청정원 떡이존득 떡강정 1,140G (6인분)",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2026.12.27",
+        "normal_price": 14990,
+        "sale_price": 12290,
+        "discount": 2700
+      }
+    ]
+  },
+  "12616": {
+    "product_id": 12616,
+    "product_name": "테이블마크 사누끼우동면 200G X 10",
+    "category_name": "냉장,냉동",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2026.12.27",
+        "normal_price": 11990,
+        "sale_price": 9990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12603": {
+    "product_id": 12603,
+    "product_name": "백설 참맛 소스 1.75L",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 5990,
+        "sale_price": 4990,
+        "discount": 1000
+      }
+    ]
+  },
+  "12604": {
+    "product_id": 12604,
+    "product_name": "이자가연면 해물 짬뽕수제비 224G X 6",
+    "category_name": "가공식품",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 13990,
+        "sale_price": 10990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12611": {
+    "product_id": 12611,
+    "product_name": "옥토모어 16.1 EDITION 750ML",
+    "category_name": "음료,주류",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.18",
+        "to_date": "2027.01.03",
+        "normal_price": 299990,
+        "sale_price": 249990,
+        "discount": 50000
+      }
+    ]
+  },
+  "12612": {
+    "product_id": 12612,
+    "product_name": "타이거 레몬라들러 330ML X 8캔",
+    "category_name": "음료,주류",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 10990,
+        "sale_price": 8990,
+        "discount": 2000
+      }
+    ]
+  },
+  "12609": {
+    "product_id": 12609,
+    "product_name": "트레비 탄산수 라임향 300ML X 30팩",
+    "category_name": "음료,주류",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.20",
+        "to_date": "2026.12.27",
+        "normal_price": 12990,
+        "sale_price": 9790,
+        "discount": 3200
+      }
+    ]
+  },
+  "12613": {
+    "product_id": 12613,
+    "product_name": "포비든 그리이너벨트리너 750ML",
+    "category_name": "음료,주류",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.18",
+        "to_date": "2027.01.03",
+        "normal_price": 17990,
+        "sale_price": 12990,
+        "discount": 5000
+      }
+    ]
+  },
+  "12610": {
+    "product_id": 12610,
+    "product_name": "프렌치카페 아라비카 블랙커피 340G",
+    "category_name": "커피,차",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 17990,
+        "sale_price": 14390,
+        "discount": 3600
+      }
+    ]
+  },
+  "12606": {
+    "product_id": 12606,
+    "product_name": "BOURBON 치즈&와사비오카키 380G",
+    "category_name": "과자,간식",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2026.12.27",
+        "normal_price": 13990,
+        "sale_price": 11190,
+        "discount": 2800
+      }
+    ]
+  },
+  "12608": {
+    "product_id": 12608,
+    "product_name": "KUZE FUKU & CO. 아마낫토 860G / 430G X 2",
+    "category_name": "과자,간식",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 17990,
+        "sale_price": 13990,
+        "discount": 4000
+      }
+    ]
+  },
+  "12607": {
+    "product_id": 12607,
+    "product_name": "MIKAKUTO 아주끼캔디 900G",
+    "category_name": "과자,간식",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2026.12.27",
+        "normal_price": 16990,
+        "sale_price": 13490,
+        "discount": 3500
+      }
+    ]
+  },
+  "12605": {
+    "product_id": 12605,
+    "product_name": "RED ROCK DELI 간장치킨맛 감자칩 640G",
+    "category_name": "과자,간식",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 12990,
+        "sale_price": 10490,
+        "discount": 2500
+      }
+    ]
+  },
+  "12576": {
+    "product_id": 12576,
+    "product_name": "FROMB 프롬비 바디 드라이어 BLDC 모터",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 129990,
+        "sale_price": 99990,
+        "discount": 30000
+      }
+    ]
+  },
+  "12571": {
+    "product_id": 12571,
+    "product_name": "LG 세탁기 21KG",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 1099000,
+        "sale_price": 879000,
+        "discount": 220000
+      }
+    ]
+  },
+  "12573": {
+    "product_id": 12573,
+    "product_name": "LG 오브제 AI 매직 870L",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 2849000,
+        "sale_price": 2249000,
+        "discount": 600000
+      }
+    ]
+  },
+  "12572": {
+    "product_id": 12572,
+    "product_name": "LG 오브제 FIT&MAX 냉장고 & 냉동고 387L & 328L",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 3249000,
+        "sale_price": 2599000,
+        "discount": 650000
+      }
+    ]
+  },
+  "12574": {
+    "product_id": 12574,
+    "product_name": "LG 오브제 워시타워 세탁25KG+건조22KG",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 4199000,
+        "sale_price": 3299000,
+        "discount": 900000
+      }
+    ]
+  },
+  "12575": {
+    "product_id": 12575,
+    "product_name": "SAMSUNG 비스포크키친핏맥스 611L",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 4299000,
+        "sale_price": 3199000,
+        "discount": 1100000
+      }
+    ]
+  },
+  "12570": {
+    "product_id": 12570,
+    "product_name": "SHARK 샤크 디텍트 클린&엠티 무선청소기 IW3241KR",
+    "category_name": "디지털,가전",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 599000,
+        "sale_price": 479000,
+        "discount": 120000
+      }
+    ]
+  },
+  "12578": {
+    "product_id": 12578,
+    "product_name": "CUCINARE 쿠치나레 통5중전골냄비 24CM",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 43990,
+        "sale_price": 34990,
+        "discount": 9000
+      }
+    ]
+  },
+  "12577": {
+    "product_id": 12577,
+    "product_name": "CUCKOO 쿠쿠 스테인리스전기포트 1.7L",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 39990,
+        "sale_price": 31990,
+        "discount": 8000
+      }
+    ]
+  },
+  "12583": {
+    "product_id": 12583,
+    "product_name": "KIRKLAND SIGNATURE 냉동용 지퍼백 32매 X 6 / 대형",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 23490,
+        "sale_price": 17990,
+        "discount": 5500
+      }
+    ]
+  },
+  "12584": {
+    "product_id": 12584,
+    "product_name": "KIRKLAND SIGNATURE 냉동용 지퍼백 44매 X 6 / 중형",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 17990,
+        "sale_price": 13990,
+        "discount": 4000
+      }
+    ]
+  },
+  "12579": {
+    "product_id": 12579,
+    "product_name": "PYREX 파이렉스 계량컵 세트 3P 500ML, 250ML,뚜껑",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 14990,
+        "sale_price": 11990,
+        "discount": 3000
+      }
+    ]
+  },
+  "12568": {
+    "product_id": 12568,
+    "product_name": "다우니섬유스프레이 화이트 티 920ML X 2개",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 19790,
+        "sale_price": 14790,
+        "discount": 5000
+      }
+    ]
+  },
+  "12569": {
+    "product_id": 12569,
+    "product_name": "페브리즈섬유탈취제 세균냄새탈취 920ML X 2개",
+    "category_name": "주방,욕실",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 19790,
+        "sale_price": 14790,
+        "discount": 5000
+      }
+    ]
+  },
+  "12592": {
+    "product_id": 12592,
+    "product_name": "BENETTE 하이넥 울 니트 S,M,L ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 39990,
+        "sale_price": 31990,
+        "discount": 8000
+      }
+    ]
+  },
+  "12618": {
+    "product_id": 12618,
+    "product_name": "BONISPAX 여성 본딩 팬츠 S,M,L ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 29990,
+        "sale_price": 23990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12602": {
+    "product_id": 12602,
+    "product_name": "COLUMBIA 키즈 스키 바지 130 - 165 ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 59990,
+        "sale_price": 45990,
+        "discount": 14000
+      }
+    ]
+  },
+  "12601": {
+    "product_id": 12601,
+    "product_name": "COLUMBIA 키즈 스키 재킷 130 - 165 ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 79990,
+        "sale_price": 59990,
+        "discount": 20000
+      }
+    ]
+  },
+  "12589": {
+    "product_id": 12589,
+    "product_name": "DIADORA 코듀로이 모자 FREE SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.10",
+        "normal_price": 17990,
+        "sale_price": 13990,
+        "discount": 4000
+      }
+    ]
+  },
+  "12591": {
+    "product_id": 12591,
+    "product_name": "ELLE 아동드로즈 5매 65 - 85 ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 18990,
+        "sale_price": 14990,
+        "discount": 4000
+      }
+    ]
+  },
+  "12600": {
+    "product_id": 12600,
+    "product_name": "GOAL STUDIO 남성 셰르파 재킷 S,M,L,XL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 47990,
+        "sale_price": 37990,
+        "discount": 10000
+      }
+    ]
+  },
+  "12598": {
+    "product_id": 12598,
+    "product_name": "KENNETH COLE 여성 본딩 청바지 67-79 ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 32990,
+        "sale_price": 25990,
+        "discount": 7000
+      }
+    ]
+  },
+  "12617": {
+    "product_id": 12617,
+    "product_name": "KIRKLAND SIGNATURE 아동 셔링 슬립온 190 - 250MM SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 31970,
+        "sale_price": 25470,
+        "discount": 6500
+      }
+    ]
+  },
+  "12587": {
+    "product_id": 12587,
+    "product_name": "MON CHATEAU 퍼 원통형 쿠션 20X60CM",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 15970,
+        "sale_price": 12470,
+        "discount": 3500
+      }
+    ]
+  },
+  "12590": {
+    "product_id": 12590,
+    "product_name": "NBA 아동용장갑 SIZE: S,M,L",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.10",
+        "normal_price": 18990,
+        "sale_price": 14990,
+        "discount": 4000
+      }
+    ]
+  },
+  "12599": {
+    "product_id": 12599,
+    "product_name": "OUTDOOR PRODUCTS 여성 플리스 조거 S,M,L ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 29990,
+        "sale_price": 23990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12597": {
+    "product_id": 12597,
+    "product_name": "PUMA 여성 플리스 팬츠 S,M,L,XL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 26990,
+        "sale_price": 21490,
+        "discount": 5500
+      }
+    ]
+  },
+  "12593": {
+    "product_id": 12593,
+    "product_name": "PUMA 여성 플리스아노락 S,M,L,XL ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 29990,
+        "sale_price": 23990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12596": {
+    "product_id": 12596,
+    "product_name": "SUPERIOR 여성 패딩 바지 28-34 ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 49990,
+        "sale_price": 39990,
+        "discount": 10000
+      }
+    ]
+  },
+  "12594": {
+    "product_id": 12594,
+    "product_name": "UCLA 여성 플리스 후디 S,M,L ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 28990,
+        "sale_price": 22990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12595": {
+    "product_id": 12595,
+    "product_name": "VISIT IN NY 여성 롱다운 자켓 S,M,L ASIAN SIZE",
+    "category_name": "의류,잡화",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 119900,
+        "sale_price": 95900,
+        "discount": 24000
+      }
+    ]
+  },
+  "12580": {
+    "product_id": 12580,
+    "product_name": "HANSSEM 한샘 2단 빨래 바구니 36.5 X 26 X 80.5CM",
+    "category_name": "생활용품",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2026.12.27",
+        "normal_price": 49990,
+        "sale_price": 39990,
+        "discount": 10000
+      }
+    ]
+  },
+  "12588": {
+    "product_id": 12588,
+    "product_name": "LUNAROVER 여행가방 66CM (26)",
+    "category_name": "생활용품",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 99990,
+        "sale_price": 79990,
+        "discount": 20000
+      }
+    ]
+  },
+  "12582": {
+    "product_id": 12582,
+    "product_name": "벤딕트 솔베아 고체 탈취제 3P",
+    "category_name": "생활용품",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 29990,
+        "sale_price": 23990,
+        "discount": 6000
+      }
+    ]
+  },
+  "12581": {
+    "product_id": 12581,
+    "product_name": "벤딕트 차량용 공기압 주입기1개",
+    "category_name": "생활용품",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 49990,
+        "sale_price": 39990,
+        "discount": 10000
+      }
+    ]
+  },
+  "12585": {
+    "product_id": 12585,
+    "product_name": "BIODANCE 바이오던스 콜라겐 딥 마스크 24매",
+    "category_name": "건강,미용",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2026.12.27",
+        "normal_price": 87990,
+        "sale_price": 69990,
+        "discount": 18000
+      }
+    ]
+  },
+  "12567": {
+    "product_id": 12567,
+    "product_name": "브라운 시리즈 9 전기 면도기 스포츠 9350CC",
+    "category_name": "건강,미용",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.03",
+        "normal_price": 314900,
+        "sale_price": 247900,
+        "discount": 67000
+      }
+    ]
+  },
+  "12586": {
+    "product_id": 12586,
+    "product_name": "연세 세브란스케어 200ML X 30개",
+    "category_name": "건강,미용",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "occurrences": [
+      {
+        "version": "2026-12-21",
+        "from_date": "2026.12.21",
+        "to_date": "2027.01.17",
+        "normal_price": 39990,
+        "sale_price": 31990,
+        "discount": 8000
+      }
+    ]
   }
 }
