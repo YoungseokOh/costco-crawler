@@ -161,9 +161,15 @@ jobs:
           echo "public_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
+      - name: Check deployment of unchanged catalog
+        id: deployment
+        if: github.ref == 'refs/heads/main' && steps.commit.outputs.changed != 'true' && inputs.force != true
+        run: python scripts/check_deployment.py
+
       - name: Dispatch private deployment workflow
-        if: ${{ steps.commit.outputs.changed == 'true' || (github.event_name == 'workflow_dispatch' && github.event.inputs.force == 'true') }}
+        if: ${{ steps.deployment.outputs.retry == 'true' || steps.commit.outputs.changed == 'true' || (github.event_name == 'workflow_dispatch' && github.event.inputs.force == 'true') }}
         env:
+          RETRY_UNCHANGED: ${{ steps.deployment.outputs.retry || 'false' }}
           TOKEN: ${{ secrets.PRIVATE_REPO_DISPATCH_TOKEN }}
           PRIVATE_REPO: YoungseokOh/hack-the-costco
           PUBLIC_REPO: ${{ github.repository }}
@@ -194,11 +200,12 @@ jobs:
             exit 1
           fi
 
-          payload=$(printf '{"event_type":"crawler_data_updated","client_payload":{"public_repo":"%s","public_sha":"%s","data_version":"%s","data_revision":"%s"}}' \
+          payload=$(printf '{"event_type":"crawler_data_updated","client_payload":{"public_repo":"%s","public_sha":"%s","data_version":"%s","data_revision":"%s","retry_unchanged":%s}}' \
             "$PUBLIC_REPO" \
             "$PUBLIC_SHA" \
             "$DATA_VERSION" \
-            "$DATA_REVISION")
+            "$DATA_REVISION" \
+            "$RETRY_UNCHANGED")
 
           response_file="$(mktemp)"
           status_code="$(curl -sS -o "$response_file" -w "%{http_code}" -X POST \

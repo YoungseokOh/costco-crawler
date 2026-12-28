@@ -33,10 +33,22 @@
 - dispatch 조건:
   - 데이터 변경(`changed=true`)이거나
   - 수동 실행 + `force=true`
+  - main에서 변경이 없어도 Hosting의 storage_version·data_revision 또는 RTDB의 공개 data_version이 다르면 재요청
+
+수집을 건너뛰거나 커밋이 없는 경우에도 안전 검사를 통과하면 배포 상태를 확인한다.
+조회 실패 시 배포를 추측하지 않고 해당 실행을 실패 처리한다. 다음 주기에 다시 확인한다.
+비공개 워크플로는 배포 직전에 최신본과 대조해 이미 반영된 요청을 종료한다.
+Hosting이 최신이면 파일 검증 후 RTDB만 갱신한다.
+
+다음 배포 장애 후 Actions의 Crawl 요약에서 `hosting_pending`과 `rtdb_pending`을 확인한다.
+두 상태의 실행 중 dispatch HTTP 2xx를 받은 비율과 다음 점검에서 같은 버전이
+`aligned`로 확인된 비율을 따로 집계한다. 새 버전으로 교체된 건은 복구율에서 제외한다.
+반복해서 대기 상태가 나오면 비공개 배포 로그를 확인한다.
 
 ## dispatch payload
 - `event_type`: `crawler_data_updated`
 - `client_payload.public_repo`: 예) `YoungseokOh/costco-crawler`
+- `client_payload.retry_unchanged`: 변경 없는 카탈로그의 배포 재요청 여부 (boolean)
 - `client_payload.public_sha`: 크롤링 후 최신 커밋 SHA
 - `client_payload.data_version`: `readlink data/current` 기반 버전명
 
